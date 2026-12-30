@@ -1,0 +1,21 @@
+:root { --night:#0d1524; --deep:#111d33; --paper:#f4efe6; --dim:#a9b4c7; --brass:#e9b44c; --coral:#ee6b5a; --line:#24365a; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--night); color:var(--paper); font:17px/1.6 "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: var(--brass); }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+header { display:flex; align-items:center; gap:14px; padding-top:32px; padding-bottom:12px; }
+.dot { width:16px; height:16px; border-radius:50%; background:var(--coral); box-shadow:0 0 0 7px rgba(238,107,90,.22); }
+.name { font:700 22px "Space Grotesk", system-ui, sans-serif; letter-spacing:.01em; text-decoration:none; color:var(--paper); }
+nav { margin-left:auto; display:flex; gap:18px; font-size:15px; }
+nav a { color:var(--dim); text-decoration:none; } nav a:hover { color:var(--paper); }
+h1 { font:700 46px/1.08 "Space Grotesk", system-ui, sans-serif; margin:56px 0 18px; letter-spacing:-.01em; }
+h2 { font:600 24px/1.25 "Space Grotesk", system-ui, sans-serif; margin:40px 0 10px; }
+p, li { color:#dde3ee; max-width: 68ch; }
+.lead { font-size:20px; color:var(--paper); }
+.watch { display:inline-block; margin:22px 0 8px; padding:12px 20px; border-radius:8px; background:var(--coral); color:#fff; text-decoration:none; font-weight:600; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-top:18px; }
+.card { border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:var(--deep); }
+.card b { display:block; font-family:"Space Grotesk", system-ui, sans-serif; margin-bottom:4px; }
+.card span { color:var(--dim); font-size:15px; }
+footer { padding-top:48px; padding-bottom:48px; color:var(--dim); font-size:14px; border-top:1px solid var(--line); margin-top:64px; }
+.small { color:var(--dim); font-size:15px; }
